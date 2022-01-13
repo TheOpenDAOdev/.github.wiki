@@ -1,4 +1,4 @@
-Do you have a project idea?  Awesome, submit a [Feature Request](https://github.com/TheOpenDAOdev/TheOpenDAOdev/issues/new?assignees=&labels=enhancement&template=feature_request.md&title=) for it, please.
+Do you have a project idea?  Awesome, submit a [Feature Request](https://github.com/TheOpenDAOdev/.github/issues/new?assignees=&labels=enhancement&template=feature_request.md&title=) for it, please.
 
 Do you have code written, and are on your way to building an OpenDAO related project?  Great, keep reading.
 
